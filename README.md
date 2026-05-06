@@ -93,7 +93,10 @@ npm run preview
 # Lint code
 npm run lint
 ```
-
+##Upcoming Builds
+ - obtaining call info to dashboard stats
+ - in-browser convo features
+   
 ## Production Deployment
 
 1. Set up environment variables in your hosting platform
@@ -103,8 +106,7 @@ npm run lint
 
 ## Support
 
-##Upcoming Builds
- - obtaining call info to dashboard stats
+
 
 For issues with:
 - **Bland AI Integration**: Check your API key and account credits
